@@ -1,0 +1,13 @@
+{
+  "name": "Sony Food Supplier Pricelist",
+  "short_name": "Sony Pricelist",
+  "description": "Buat pricelist pelanggan Sony Food Supplier.",
+  "start_url": "./pricelist-wa.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#df0303",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
